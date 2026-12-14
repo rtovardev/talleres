@@ -1,8 +1,8 @@
 # Un sistema, no una conversación
 
-Taller teórico-práctico para montar tu propio sistema operativo de IA (AIOS): un espacio de trabajo en texto plano con contexto, memoria y capacidades propias desde el que un agente opera sobre tus archivos.
+Taller teórico-práctico para pasar de chats sueltos a tu propia **wiki personal de IA**: un espacio de trabajo en texto plano con contexto (`AGENTS.md`), memoria persistente y skills reutilizables desde el que tu agente trabaja sobre tus archivos.
 
-La plantilla completa vive en su propio repositorio para que puedas copiarla con **Use this template**: **[`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios)**.
+> **Evolución del taller:** en lugar de clonar un repositorio plantilla completo, hoy todo se configura directamente con dos skills abiertas de **[`rtovardev/skills`](https://github.com/rtovardev/skills)**: **`/setup-wiki`** (te entrevista y arma o mejora tu wiki) y **`/tend-wiki`** (la audita y la mantiene limpia).
 
 ## Dónde se dictó
 
@@ -10,10 +10,10 @@ La plantilla completa vive en su propio repositorio para que puedas copiarla con
 |---|---|---|---|
 | 2026-10-19 | CONTECS 2026 | Universidad Tecnológica de Panamá (UTP) | Taller teórico-práctico de 2 horas, cada participante en su laptop |
 
-## Plantilla del taller
+## Requisitos
 
-- **Repositorio plantilla:** [`https://github.com/rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios)
-- **Requisitos:** una laptop y [OpenCode](https://opencode.ai) (versión 1, de código abierto y gratuito). La plantilla sigue el estándar `AGENTS.md` y Agent Skills, así que también funciona con Codex y Claude Code.
+- Una laptop con un agente compatible con [Agent Skills](https://agentskills.io) y `AGENTS.md`: **Claude Code**, **Codex** u **OpenCode**.
+- Node.js (para instalar el set de skills con `npx`).
 
 ## Qué cubre el taller
 
@@ -22,47 +22,48 @@ La plantilla completa vive en su propio repositorio para que puedas copiarla con
 - La ventana de contexto y la anatomía de una instrucción bien construida.
 - Grounding: entregar fuentes propias y exigir respuestas trazables a esas fuentes.
 - El ciclo del agente: recibir, decidir, usar una herramienta, observar e iterar.
-- Las tres capas en texto plano de un sistema personal de IA:
-  - **Contexto (`AGENTS.md`):** quién eres, qué estudias o trabajas y cómo quieres que opere el agente.
+- Las tres capas en texto plano de una wiki personal de IA:
+  - **Contexto (`AGENTS.md`):** quién eres, en qué trabajas o estudias y cómo quieres que opere el agente.
   - **Memoria (`memory/`):** notas en Markdown con un índice que sobreviven al cerrar el chat.
-  - **Capacidades (`.agents/skills/`):** instrucciones repetibles que se activan por su descripción.
+  - **Skills (`.agents/skills/`):** instrucciones repetibles que se activan por su descripción.
 - Verificación de una salida en tres capas: fuentes y hechos, supuestos y decisiones, y forma.
 
 ## Ruta práctica en tres pasos
 
-### 1. Montar tu AIOS y auditarlo
+### 1. Instalar el set de skills y montar (o mejorar) tu wiki
 
-Instala OpenCode (v1.19.3) y clona la plantilla (o crea tu copia privada en GitHub con **Use this template**):
+Crea una carpeta nueva —o abre la que ya usas— e instala el set de skills:
 
 ```bash
-git clone https://github.com/rtovardev/rtovar-aios.git mi-sistema
-cd mi-sistema
-opencode
+mkdir mi-wiki && cd mi-wiki
+npx skills@latest add rtovardev/skills
 ```
 
-Dentro de OpenCode, ejecuta:
+Abre tu agente dentro de esa carpeta y ejecuta:
 
-1. `/conoceme` — el agente te entrevista una pregunta a la vez, llena tu `AGENTS.md`, organiza tus carpetas y crea la primera nota en `memory/`.
-2. `/audit` — revisa tu espacio, te da un puntaje sobre 100 y propone tres mejoras concretas. Aplica al menos una y vuelve a correrlo.
+1. **`/setup-wiki`** (`$setup-wiki` en Codex) — si empiezas de cero, te entrevista una pregunta a la vez, crea `AGENTS.md` y arma tu carpeta de memoria; si ya tienes un sistema, lo audita y propone mejoras sin sobrescribir lo que ya funciona.
+2. **`/tend-wiki`** — revisa tu contexto y tu memoria, detecta notas desactualizadas o duplicadas y te propone podas concretas.
 
-### 2. Escribir tu propia skill
+### 2. Trabajar con método y sumar tus propias skills
 
-Usa `/crear-skill` (o crea una carpeta dentro de `.agents/skills/`) para convertir una tarea que repites en una capacidad reutilizable, y comprueba en vivo por qué la **descripción** —y no el nombre— es lo que dispara la skill cuando pides la tarea en lenguaje natural.
+Usa **`align`** → **`/finish`** → **`recap-session`** para delegar trabajos largos (informes, propuestas, estudio con **`exam-prep`**), y corre **`/tend-skills`** cada cierto tiempo para auditar qué skills usas realmente y cuáles conviene crear, unir o retirar.
 
-### 3. Conectar herramientas externas y publicar algo real
+### 3. Conectar herramientas externas con criterio de seguridad
 
-Usa `/conectar` para vincular herramientas externas (calendario, correo o GitHub) mediante [Composio](https://composio.dev) con tu clave en la variable de entorno `COMPOSIO_CONSUMER_KEY` (nunca en archivos del repo), y prueba cerrar un flujo completo publicando una página web desde tu propio AIOS.
+Conecta tu calendario, correo o GitHub usando conectores nativos o MCP (por ejemplo con [Composio](https://composio.dev), siempre con tus claves en variables de entorno y nunca en archivos del repo).
 
 ## Seguridad básica
 
-- Mantén activas las aprobaciones de `opencode.json` para editar archivos, correr comandos o invocar herramientas externas.
-- Lee el nombre de cada acción externa antes de aprobarla (`SEND`, `CREATE`, `UPDATE`, `DELETE`).
-- Si respaldas tu sistema personal en GitHub, usa un repositorio **privado**.
+- Mantén activas las aprobaciones antes de enviar mensajes, escribir en servicios externos o borrar archivos.
+- Nunca guardes contraseñas ni tokens dentro de tu wiki.
+- Si respaldas tu wiki en GitHub, usa un repositorio **privado**.
 
 ## Siguiente paso
 
-Cuando ya uses tu sistema a diario, puedes sumar skills reutilizables desde [`rtovardev/skills`](https://github.com/rtovardev/skills) o pasar a programar tus propios agentes en Python en [`agentes-pydantic-ai/`](../agentes-pydantic-ai/).
+Cuando ya uses tu wiki a diario, puedes pasar a programar tus propios agentes en Python en [`agentes-pydantic-ai/`](../agentes-pydantic-ai/).
+
+*(Nota histórica: la plantilla original usada el día de CONTECS 2026 sigue disponible como referencia en [`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios).)*
 
 ## Licencia
 
-Guía bajo [CC BY 4.0](../LICENSE-CONTENT). La plantilla [`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios) usa licencia MIT.
+Guía bajo [CC BY 4.0](../LICENSE-CONTENT). Las skills de [`rtovardev/skills`](https://github.com/rtovardev/skills) usan licencia MIT.
