@@ -34,7 +34,7 @@ Charla con demostraciones para distinguir chatbots, proyectos con contexto, asis
 
 ## Origen
 
-Material consolidado desde el repositorio público archivado [`rtovardev/charla-chatbot-asistente-personal-utp`](https://github.com/rtovardev/charla-chatbot-asistente-personal-utp).
+Material consolidado en `rtovardev/talleres` a partir del repositorio original `charla-chatbot-asistente-personal-utp`.
 
 ## Licencia
 

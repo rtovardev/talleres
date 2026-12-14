@@ -2,7 +2,7 @@
 
 Material abierto de mis charlas y talleres sobre inteligencia artificial aplicada y agentes, organizados por tema en lugar de por evento.
 
-Cada carpeta agrupa los notebooks, briefs, resúmenes y guías de un mismo programa junto con el registro de dónde y cuándo se dictó. Más contexto en [ricardotovar.vercel.app](https://ricardotovar.vercel.app).
+Cada carpeta agrupa los notebooks, briefs, resúmenes y guías de un mismo programa junto con el registro de dónde y cuándo se dictó. Más contexto en [ricardotovar.ricardotovar-dev.workers.dev](https://ricardotovar.ricardotovar-dev.workers.dev).
 
 ## Ruta de aprendizaje
 
@@ -49,4 +49,4 @@ Esta licencia dual rige todo el material publicado en este repositorio y reempla
 
 ---
 
-[Ricardo Tovar](https://ricardotovar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ricardotovar-ai) · [X](https://x.com/rtovardev) · [Instagram](https://www.instagram.com/ricardotovar.ai)
+[Ricardo Tovar](https://ricardotovar.ricardotovar-dev.workers.dev) · [LinkedIn](https://www.linkedin.com/in/ricardotovar-ai) · [X](https://x.com/rtovardev) · [Instagram](https://www.instagram.com/ricardotovar.ai)

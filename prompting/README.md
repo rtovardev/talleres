@@ -36,7 +36,7 @@ Taller práctico para pasar de prompts aislados a instrucciones verificables con
 
 ## Origen
 
-Material consolidado desde el repositorio público archivado [`rtovardev/taller-prompting-utp`](https://github.com/rtovardev/taller-prompting-utp).
+Material consolidado en `rtovardev/talleres` a partir del repositorio original `taller-prompting-utp`.
 
 ## Licencia
 

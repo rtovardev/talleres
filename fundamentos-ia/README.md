@@ -41,7 +41,7 @@ En la sesión original, las tres prácticas en vivo se hicieron con un agente de
 
 ## Origen
 
-Material consolidado desde el repositorio público archivado [`rtovardev/taller-fundamentos-ia-innovatech-ieee`](https://github.com/rtovardev/taller-fundamentos-ia-innovatech-ieee).
+Material consolidado en `rtovardev/talleres` a partir del repositorio original `taller-fundamentos-ia-innovatech-ieee`.
 
 ## Licencia
 
