@@ -49,10 +49,7 @@ Necesitas conocimientos básicos de Python, una cuenta de Google y una clave pro
 
 ## Origen
 
-Material consolidado desde los repositorios públicos originales:
-
-- [`rtovardev/taller-agentes-pydantic-ai-fisc-2026`](https://github.com/rtovardev/taller-agentes-pydantic-ai-fisc-2026) (archivado)
-- [`rtovardev/pydantic-pycon`](https://github.com/rtovardev/pydantic-pycon)
+Material consolidado en `rtovardev/talleres` a partir de los repositorios originales del taller FISC 2026 (`taller-agentes-pydantic-ai-fisc-2026`) y de la charla en PyCon Panamá 2026 (`pydantic-pycon`).
 
 ## Licencia
 

@@ -51,7 +51,7 @@ Ideas para extenderlo: sumar lectura de una página web, conectar un servicio de
 
 ## Origen
 
-Material consolidado desde el repositorio público archivado [`rtovardev/taller-langchain-agentes`](https://github.com/rtovardev/taller-langchain-agentes).
+Material consolidado en `rtovardev/talleres` a partir del repositorio original `taller-langchain-agentes`.
 
 ## Licencia
 
