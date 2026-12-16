@@ -34,9 +34,6 @@ Taller práctico para pasar de prompts aislados a instrucciones verificables con
 3. No pegues las claves en una celda ni las subas a Git.
 4. Ejecuta las celdas en orden y compara tus resultados con los criterios de [`resumen.pdf`](resumen.pdf).
 
-## Origen
-
-Material consolidado en `rtovardev/talleres` a partir del repositorio original `taller-prompting-utp`.
 
 ## Licencia
 

@@ -2,7 +2,7 @@
 
 Taller teórico-práctico para pasar de chats sueltos a tu propia **wiki personal de IA**: un espacio de trabajo en texto plano con contexto (`AGENTS.md`), memoria persistente y skills reutilizables desde el que tu agente trabaja sobre tus archivos.
 
-> **Evolución del taller:** en lugar de clonar un repositorio plantilla completo, hoy todo se configura directamente con dos skills abiertas de **[`rtovardev/skills`](https://github.com/rtovardev/skills)**: **`/setup-wiki`** (te entrevista y arma o mejora tu wiki) y **`/tend-wiki`** (la audita y la mantiene limpia).
+> **Evolución del taller:** en lugar de clonar un repositorio plantilla completo, hoy todo se configura directamente con una sola skill abierta de **[`rtovardev/skills`](https://github.com/rtovardev/skills)**: **`/wiki`** (te entrevista y arma tu wiki desde cero, adopta una carpeta de notas existente o la audita y poda cuando ya está activa).
 
 ## Dónde se dictó
 
@@ -41,12 +41,11 @@ npx skills@latest add rtovardev/skills
 
 Abre tu agente dentro de esa carpeta y ejecuta:
 
-1. **`/setup-wiki`** (`$setup-wiki` en Codex) — si empiezas de cero, te entrevista una pregunta a la vez, crea `AGENTS.md` y arma tu carpeta de memoria; si ya tienes un sistema, lo audita y propone mejoras sin sobrescribir lo que ya funciona.
-2. **`/tend-wiki`** — revisa tu contexto y tu memoria, detecta notas desactualizadas o duplicadas y te propone podas concretas.
+- **`/wiki`** (`$wiki` en Codex) — se adapta a lo que encuentra en la carpeta: si empiezas de cero, te entrevista, crea `AGENTS.md` y arma tu carpeta de memoria; si ya tienes notas o una wiki activa, la audita, detecta duplicados o notas desactualizadas y te propone mejoras o podas concretas sin sobrescribir lo que ya funciona.
 
 ### 2. Trabajar con método y sumar tus propias skills
 
-Usa **`align`** → **`/finish`** → **`recap-session`** para delegar trabajos largos (informes, propuestas, estudio con **`exam-prep`**), y corre **`/tend-skills`** cada cierto tiempo para auditar qué skills usas realmente y cuáles conviene crear, unir o retirar.
+Usa **`align`** → **`/finish`** → **`recap-session`** para delegar trabajos largos (informes, propuestas, investigación), **`study`** para montar un espacio de estudio con fuentes citadas y recall espaciado, **`document-work`** para guardar lo que vale la pena, y corre **`/tend-skills`** cada cierto tiempo para auditar qué skills usas realmente y cuáles conviene crear, unir o retirar.
 
 ### 3. Conectar herramientas externas con criterio de seguridad
 
@@ -62,7 +61,6 @@ Conecta tu calendario, correo o GitHub usando conectores nativos o MCP (por ejem
 
 Cuando ya uses tu wiki a diario, puedes pasar a programar tus propios agentes en Python en [`agentes-pydantic-ai/`](../agentes-pydantic-ai/).
 
-*(Nota histórica: la plantilla original usada el día de CONTECS 2026 sigue disponible como referencia en [`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios).)*
 
 ## Licencia
 

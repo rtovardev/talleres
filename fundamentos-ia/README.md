@@ -23,9 +23,7 @@ Taller práctico sobre los principios que permanecen aunque cambien los modelos:
 - Qué puede y qué no puede resolver un modelo por sí solo.
 - Contexto, instrucciones y verificación con fuentes propias (grounding).
 - Del modelo al agente: herramientas, skills y memoria.
-- Espacio personal de trabajo con IA (AIOS) y criterio para supervisar resultados.
-
-En la sesión original, las tres prácticas en vivo se hicieron con un agente de código en la laptop: instalarlo, adaptarlo al flujo propio y escribir una primera skill sobre la plantilla [`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios).
+- Espacio personal de trabajo con IA (wiki personal) y criterio para supervisar resultados.
 
 ## Cómo repetirlo
 
@@ -37,11 +35,8 @@ En la sesión original, las tres prácticas en vivo se hicieron con un agente de
 
 **Opción B — Práctica completa en tu laptop:**
 
-1. Sigue la guía de instalación y arranque de [`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios) (o pasa al paso 4 en [`un-sistema-no-una-conversacion/`](../un-sistema-no-una-conversacion/)).
+1. Instala [`rtovardev/skills`](https://github.com/rtovardev/skills) y sigue la guía de [`un-sistema-no-una-conversacion/`](../un-sistema-no-una-conversacion/) usando `/wiki`.
 
-## Origen
-
-Material consolidado en `rtovardev/talleres` a partir del repositorio original `taller-fundamentos-ia-innovatech-ieee`.
 
 ## Licencia
 
