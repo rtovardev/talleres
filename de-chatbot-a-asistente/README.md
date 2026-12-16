@@ -32,9 +32,6 @@ Charla con demostraciones para distinguir chatbots, proyectos con contexto, asis
 2. Solo necesitas una cuenta de Google: no hace falta programar ni configurar una clave de API.
 3. Escribe una tarea académica real en una oración, define las fuentes permitidas y el formato de salida, arma un plan semanal corto y valida cada criterio de [`resumen.pdf`](resumen.pdf).
 
-## Origen
-
-Material consolidado en `rtovardev/talleres` a partir del repositorio original `charla-chatbot-asistente-personal-utp`.
 
 ## Licencia
 

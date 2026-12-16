@@ -61,7 +61,6 @@ Conecta tu calendario, correo o GitHub usando conectores nativos o MCP (por ejem
 
 Cuando ya uses tu wiki a diario, puedes pasar a programar tus propios agentes en Python en [`agentes-pydantic-ai/`](../agentes-pydantic-ai/).
 
-*(Nota histórica: la plantilla original usada el día de CONTECS 2026 sigue disponible como referencia en [`rtovardev/rtovar-aios`](https://github.com/rtovardev/rtovar-aios).)*
 
 ## Licencia
 

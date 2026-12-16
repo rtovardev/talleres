@@ -49,9 +49,6 @@ Para llevar el mismo agente a un proyecto reproducible en tu equipo:
 
 Ideas para extenderlo: sumar lectura de una página web, conectar un servicio de tareas con permiso explícito o consultar una API pública de datos en vivo. Empieza con una sola herramienta y un caso de aceptación verificable.
 
-## Origen
-
-Material consolidado en `rtovardev/talleres` a partir del repositorio original `taller-langchain-agentes`.
 
 ## Licencia
 

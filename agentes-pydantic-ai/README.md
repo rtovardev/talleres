@@ -47,9 +47,6 @@ Necesitas conocimientos básicos de Python, una cuenta de Google y una clave pro
 - [Skill oficial de Pydantic AI para coding agents](https://pydantic.dev/docs/ai/overview/coding-agent-skills/)
 - [Pydantic Evals](https://pydantic.dev/docs/ai/evals/evals/)
 
-## Origen
-
-Material consolidado en `rtovardev/talleres` a partir de los repositorios originales del taller FISC 2026 (`taller-agentes-pydantic-ai-fisc-2026`) y de la charla en PyCon Panamá 2026 (`pydantic-pycon`).
 
 ## Licencia
 
