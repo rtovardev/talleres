@@ -11,7 +11,7 @@ Los seis temas siguen una progresión de menor a mayor complejidad técnica:
 1. **Entender** — qué hace y qué no hace un modelo, contexto, grounding, herramientas, skills y memoria ([`fundamentos-ia/`](fundamentos-ia/)).
 2. **Pedir bien** — instrucciones verificables, evaluación con rúbrica y un primer agente con herramientas ([`prompting/`](prompting/)).
 3. **Darle contexto** — pasar de chats aislados a un asistente personal con fuentes propias y revisión humana ([`de-chatbot-a-asistente/`](de-chatbot-a-asistente/)).
-4. **Montar tu wiki personal** — construir un espacio de trabajo persistente con `AGENTS.md`, memoria en texto plano y skills usando `/setup-wiki` y `/tend-wiki` de [`rtovardev/skills`](https://github.com/rtovardev/skills) ([`un-sistema-no-una-conversacion/`](un-sistema-no-una-conversacion/)).
+4. **Montar tu wiki personal** — construir un espacio de trabajo persistente con `AGENTS.md`, memoria en texto plano y skills usando `/wiki` de [`rtovardev/skills`](https://github.com/rtovardev/skills) ([`un-sistema-no-una-conversacion/`](un-sistema-no-una-conversacion/)).
 5. **Programar agentes con Pydantic AI** — salidas tipadas y validadas, herramientas, historial y criterios para producción ([`agentes-pydantic-ai/`](agentes-pydantic-ai/)).
 6. **Programar agentes con LangChain** — agente investigador con búsqueda web, streaming, memoria y salto del notebook a un proyecto local con `uv` ([`agentes-langchain/`](agentes-langchain/)).
 
@@ -35,7 +35,7 @@ Los seis temas siguen una progresión de menor a mayor complejidad técnica:
 
 ## Repositorio de skills
 
-- **[`rtovardev/skills`](https://github.com/rtovardev/skills)** — set de 8 skills abiertas para productividad, estudio y montar o mejorar tu propia wiki personal (`setup-wiki`, `tend-wiki`, `align`, `/finish`, `recap-session`, `tend-skills`, `document-work`, `exam-prep`). Ya no hace falta clonar una plantilla completa aparte: se instala con `npx skills@latest add rtovardev/skills`.
+- **[`rtovardev/skills`](https://github.com/rtovardev/skills)** (también en [skills.sh](https://skills.sh/rtovardev/skills)) — set de 7 skills abiertas para productividad, estudio y montar o mejorar tu propia wiki personal (`/wiki`, `align`, `/finish`, `recap-session`, `/tend-skills`, `document-work`, `study`). Ya no hace falta clonar una plantilla completa aparte: se instala con `npx skills@latest add rtovardev/skills`.
 
 ## Licencia
 
