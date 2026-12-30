@@ -2,7 +2,7 @@
 
 Material abierto de mis charlas y talleres sobre inteligencia artificial aplicada y agentes, organizados por tema en lugar de por evento.
 
-Cada carpeta agrupa los notebooks, briefs, resúmenes y guías de un mismo programa junto con el registro de dónde y cuándo se dictó. Más contexto en [ricardotovar.ricardotovar-dev.workers.dev](https://ricardotovar.ricardotovar-dev.workers.dev).
+Cada carpeta agrupa los notebooks, briefs, resúmenes y guías de un mismo programa junto con el registro de dónde y cuándo se dictó. Más contexto en [ricardotovar.vercel.app](https://ricardotovar.vercel.app).
 
 ## Ruta de aprendizaje
 
@@ -35,7 +35,7 @@ Los seis temas siguen una progresión de menor a mayor complejidad técnica:
 
 ## Repositorio de skills
 
-- **[`rtovardev/skills`](https://github.com/rtovardev/skills)** (también en [skills.sh](https://skills.sh/rtovardev/skills)) — set de 7 skills abiertas para productividad, estudio y montar o mejorar tu propia wiki personal (`/wiki`, `align`, `/finish`, `recap-session`, `/tend-skills`, `document-work`, `study`). Ya no hace falta clonar una plantilla completa aparte: se instala con `npx skills@latest add rtovardev/skills`.
+- **[`rtovardev/skills`](https://github.com/rtovardev/skills)** (también en [skills.sh](https://skills.sh/rtovardev/skills)) — set de 9 skills abiertas en tres dominios —**wiki**, **productividad** y **git**— (`/wiki`, `document-work`, `align`, `/finish`, `recap-session`, `web-research`, `/tend-skills`, `git-start` y `git-ship`). Ya no hace falta clonar una plantilla completa aparte: se instala con `npx skills@latest add rtovardev/skills`.
 
 ## Licencia
 
@@ -48,4 +48,4 @@ Esta licencia dual rige todo el material publicado en este repositorio y reempla
 
 ---
 
-[Ricardo Tovar](https://ricardotovar.ricardotovar-dev.workers.dev) · [LinkedIn](https://www.linkedin.com/in/ricardotovar-ai) · [X](https://x.com/rtovardev) · [Instagram](https://www.instagram.com/ricardotovar.ai)
+[Ricardo Tovar](https://ricardotovar.vercel.app) · [MART automations](https://martautomations.com) · [LinkedIn](https://www.linkedin.com/in/ricardotovar-ai) · [X](https://x.com/rtovardev) · [Instagram](https://www.instagram.com/ricardotovar.ai)
